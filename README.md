@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Kiran Kadam 👋
 
-<!--
-**KiranGit5004/KiranGit5004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring Data Analyst + System Administrator  
+📊 Skills: SQL | Excel | Power BI | Python | Linux | AWS | Ansible | Servers |  Git & GitHub | 
+🐧 Linux Certified | AWS Certified (Global)
 
-Here are some ideas to get you started:
+## 🚀 Current Focus
+- Building real-world Data Analytics projects  
+- Strengthening DevOps + Automation skills  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projects
+Coming soon...
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/kiran-kadam-84a66224a/
+- Email: kirankadam320@gmail.com
