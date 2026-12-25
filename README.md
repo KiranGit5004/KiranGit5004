@@ -9,8 +9,8 @@
 - Strengthening DevOps + Automation skills  
 
 ## 📌 Projects
-Coming soon...
+
 
 ## 📫 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/kiran-kadam-84a66224a/
+- LinkedIn:
 - Email: kirankadam320@gmail.com
